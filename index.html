@@ -103,7 +103,7 @@
     <div class="flex items-center justify-center">
       <button
         id="openBtn"
-        class="bg-green-500 text-white px-6 py-3 rounded-lg font-bold shadow-md hover:bg-green-600"
+        class="bg-[#78858c] text-white px-6 py-3 rounded-lg font-bold shadow-md"
       >
         Gané 🎮
       </button>
@@ -111,21 +111,26 @@
 
     <div
       id="winModal"
-      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/70"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/70 w-full"
     >
-      <div
-        class="bg-white rounded-2xl shadow-2xl p-6 w-80 max-w-[90%] text-center"
-      >
-        <h2 id="winTitle" class="text-2xl font-bold text-green-600">
-          🎉 ¡Ganaste! 🎉
-        </h2>
-
+      <div class="bg-[#192A32] rounded-2xl shadow-2xl p-6 w-[100%] text-center">
+        <h2 id="winTitle" class="text-sm font-bold text-[#A8BEC9]">YOU WON!</h2>
+        <h3 class="text-[#31C4BE] flex items-center justify-center gap-2">
+          <p class="text-8xl font-bold">X</p>
+          <p class="text-4xl font-bold">TAKES THE ROUND</p>
+        </h3>
         <div class="mt-4 flex justify-center gap-3">
           <button
             id="closeBtn"
-            class="bg-green-600 text-white px-4 py-2 rounded-md font-semibold hover:bg-green-700"
+            class="bg-[#A8BEC9] text-black px-4 py-2 rounded-md font-semibold shadow-[0_6px_0_#626d73]"
           >
             Cerrar
+          </button>
+          <button
+            id="closeBtn"
+            class="bg-[#F2B237] text-black px-4 py-2 rounded-md font-semibold shadow-[0_6px_0_#a87a25]"
+          >
+            Next Round
           </button>
         </div>
       </div>
